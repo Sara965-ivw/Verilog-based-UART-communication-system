@@ -1,0 +1,10 @@
+vvp build/uart_top_with_fifo_tb.vvp
+VCD info: dumpfile build/uart.vcd opened for output.
+PASS: UART 8N1, 21 received frames, ordering, overflow, underflow, wraparound
+tb/uart_top_with_fifo_tb.v:74: $finish called at 21875360000 (1ps)
+vvp build/simple_fifo_tb.vvp
+PASS: FIFO depth 3, simultaneous operations, wraparound, rejected accesses
+tb/simple_fifo_tb.v:28: $finish called at 116000 (1ps)
+vvp build/uart_rx_tb.vvp
+PASS: RX false-start rejection, invalid stop, valid frames, recovery
+tb/uart_rx_tb.v:34: $finish called at 3859215000 (1ps)
